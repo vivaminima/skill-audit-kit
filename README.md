@@ -127,6 +127,7 @@ MIT licence. See CHANGELOG.md for what changed.
 ## More from Vivaminima
 
 - **Skill Audit Pro ($19)**, the paid edition of this tool, one-time payment on Gumroad: https://vivastory4.gumroad.com/l/skill-audit-pro
+- **Pro - Everything ($49)**: all 16 Pro tools in one bundle, one payment: https://vivastory4.gumroad.com/l/pro-everything?utm_source=github-readme&utm_campaign=bundle
 
   <a href="https://vivastory4.gumroad.com/l/skill-audit-pro"><img src="https://raw.githubusercontent.com/vivaminima/vivaminima/main/img/skill-audit-kit.png" width="480" alt="Skill Audit Pro"></a>
 
