@@ -2,6 +2,8 @@
 
 *Part of the [Vivaminima tools](https://github.com/vivaminima) for Claude Code users.*
 
+**Want more?** [Skill Audit Pro](https://vivastory4.gumroad.com/l/skill-audit-pro?utm_source=github-readme&utm_campaign=skill-audit-kit) is the paid edition, $19 one-time. Or get [all 16 Pro tools for $49](https://vivastory4.gumroad.com/l/pro-everything?utm_source=github-readme&utm_campaign=bundle), one payment.
+
 <img src="https://raw.githubusercontent.com/vivaminima/vivaminima/main/img/run/skill-audit-kit.png" width="760" alt="skill-audit-kit: real output of the free version on a made-up sample">
 
 **Install in Claude Code:** `/plugin install skill-audit-kit --marketplace vivaminima/vivaminima`
@@ -126,10 +128,10 @@ MIT licence. See CHANGELOG.md for what changed.
 
 ## More from Vivaminima
 
-- **Skill Audit Pro ($19)**, the paid edition of this tool, one-time payment on Gumroad: https://vivastory4.gumroad.com/l/skill-audit-pro
+- **Skill Audit Pro ($19)**, the paid edition of this tool, one-time payment on Gumroad: https://vivastory4.gumroad.com/l/skill-audit-pro?utm_source=github-readme&utm_campaign=skill-audit-kit
 - **Pro - Everything ($49)**: all 16 Pro tools in one bundle, one payment: https://vivastory4.gumroad.com/l/pro-everything?utm_source=github-readme&utm_campaign=bundle
 
-  <a href="https://vivastory4.gumroad.com/l/skill-audit-pro"><img src="https://raw.githubusercontent.com/vivaminima/vivaminima/main/img/skill-audit-kit.png" width="480" alt="Skill Audit Pro"></a>
+  <a href="https://vivastory4.gumroad.com/l/skill-audit-pro?utm_source=github-readme&utm_campaign=skill-audit-kit"><img src="https://raw.githubusercontent.com/vivaminima/vivaminima/main/img/skill-audit-kit.png" width="480" alt="Skill Audit Pro"></a>
 
 - **Token Audit Kit ($19)** — see how many tokens your CLAUDE.md and its @imports cost before your first prompt, and a step-by-step guide to split it. Free script: https://github.com/vivaminima/context-file-audit · Paid kit (store): https://vivastory4.gumroad.com
 - Free tools: [skill-audit-kit](https://github.com/vivaminima/skill-audit-kit) · [secret-map](https://github.com/vivaminima/secret-map) · [inbox-ledger](https://github.com/vivaminima/inbox-ledger)
